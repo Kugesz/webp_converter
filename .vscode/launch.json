@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Convert Images",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/converter.py",
+      "console": "integratedTerminal",
+      "args": ["--input", "./sample_images"],
+      "justMyCode": true
+    }
+  ]
+}
